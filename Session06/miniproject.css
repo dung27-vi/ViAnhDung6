@@ -1,0 +1,14 @@
+html{
+    font-family: Arial, sans-serif;
+
+    background-color: #fff7ed
+}
+h1{
+    text-align: center;
+    color: #fde68a
+}
+h2{
+    color: #fed7aa;
+    border-bottom: 2px solid #fed7aa;
+    padding-bottom: 5px;
+}
